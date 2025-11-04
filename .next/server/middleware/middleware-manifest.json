@@ -1,0 +1,31 @@
+{
+  "sorted_middleware": [],
+  "middleware": {
+    "/": {
+      "files": [
+        "server/edge/chunks/_0a838a2c._.js",
+        "server/edge/chunks/[root-of-the-server]__c28bd568._.js",
+        "server/edge/chunks/edge-wrapper_165d640b.js"
+      ],
+      "name": "middleware",
+      "page": "/",
+      "matchers": [
+        {
+          "regexp": "/:nextData(_next/data/[^/]{1,})?/api/:path*{(\\\\.json)}?",
+          "originalSource": "/api/:path*"
+        }
+      ],
+      "wasm": [],
+      "assets": [],
+      "env": {
+        "__NEXT_BUILD_ID": "development",
+        "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY": "kNbUpPghaC9n+HBkTD6Ohp5t73/JQ+MTd5a8bdrtIJk=",
+        "__NEXT_PREVIEW_MODE_ID": "c4fed32ffeac05f02add435f702dfd99",
+        "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "23615424ba525dd73c28233cd91e349c28644ff00c8741768c5786eefc61e8eb",
+        "__NEXT_PREVIEW_MODE_SIGNING_KEY": "8c78acd3aee32d706537a7c2cf03768541291e51f0d74e9d474d8b2071e7d630"
+      }
+    }
+  },
+  "instrumentation": null,
+  "functions": {}
+}
