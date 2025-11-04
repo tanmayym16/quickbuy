@@ -1,3 +1,76 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "product-1",
+      "description": "A stylish leather handbag.",
+      "imageUrl": "https://images.unsplash.com/photo-1760624294469-550753ec203a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxoYW5kYmFnJTIwbGVhdGhlcnxlbnwwfHx8fDE3NjIyNDI4NjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "handbag leather"
+    },
+    {
+      "id": "product-2",
+      "description": "A modern smartwatch.",
+      "imageUrl": "https://images.unsplash.com/photo-1664219624934-28ae1ad77b8f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxzbWFydHdhdGNoJTIwdGVjaHxlbnwwfHx8fDE3NjIyMjU4NDh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "smartwatch tech"
+    },
+    {
+      "id": "product-3",
+      "description": "Comfortable running shoes.",
+      "imageUrl": "https://images.unsplash.com/photo-1708214837986-c3c3592c7a3e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxzaG9lcyUyMHJ1bm5pbmd8ZW58MHx8fHwxNzYyMTQ1ODU2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "shoes running"
+    },
+    {
+      "id": "product-4",
+      "description": "Wireless noise-cancelling headphones.",
+      "imageUrl": "https://images.unsplash.com/photo-1595598237436-bf64a3bf18cd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxoZWFkcGhvbmVzJTIwYXVkaW98ZW58MHx8fHwxNzYyMjI1ODQ4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "headphones audio"
+    },
+    {
+      "id": "product-5",
+      "description": "A classic denim jacket.",
+      "imageUrl": "https://images.unsplash.com/photo-1520076571596-3040afbb4f16?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxqYWNrZXQlMjBkZW5pbXxlbnwwfHx8fDE3NjIyNDI4NjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "jacket denim"
+    },
+    {
+      "id": "product-6",
+      "description": "An elegant fountain pen.",
+      "imageUrl": "https://images.unsplash.com/photo-1565121973843-db0951eeb131?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cGVuJTIwd3JpdGluZ3xlbnwwfHx8fDE3NjIyNDI4NjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pen writing"
+    },
+    {
+      "id": "product-7",
+      "description": "A professional DSLR camera.",
+      "imageUrl": "https://images.unsplash.com/photo-1663639466989-3cd40f807ff6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjYW1lcmElMjBwaG90b2dyYXBoeXxlbnwwfHx8fDE3NjIxMzE0MjB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "camera photography"
+    },
+    {
+      "id": "product-8",
+      "description": "A sleek minimalist wallet.",
+      "imageUrl": "https://images.unsplash.com/photo-1620109177589-677c8d0ceba6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8d2FsbGV0JTIwbGVhdGhlcnxlbnwwfHx8fDE3NjIyNDI4NjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wallet leather"
+    },
+    {
+      "id": "product-9",
+      "description": "A vintage-style turntable.",
+      "imageUrl": "https://images.unsplash.com/photo-1695372511939-0b3474d76ba0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx0dXJudGFibGUlMjBtdXNpY3xlbnwwfHx8fDE3NjIyNDI4NjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "turntable music"
+    },
+    {
+      "id": "product-10",
+      "description": "A designer silk scarf.",
+      "imageUrl": "https://images.unsplash.com/photo-1707978932202-751b08324daf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzY2FyZiUyMHNpbGt8ZW58MHx8fHwxNzYyMjQyODYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "scarf silk"
+    },
+    {
+      "id": "product-11",
+      "description": "A high-performance gaming mouse.",
+      "imageUrl": "https://images.unsplash.com/photo-1756928626869-d15f71c42c68?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxtb3VzZSUyMGdhbWluZ3xlbnwwfHx8fDE3NjIyNDI4NjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mouse gaming"
+    },
+    {
+      "id": "product-12",
+      "description": "A set of aromatic scented candles.",
+      "imageUrl": "https://images.unsplash.com/photo-1706427655877-9ace953873a8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxjYW5kbGVzJTIwaG9tZXxlbnwwfHx8fDE3NjIyNDI4NjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "candles home"
+    }
+  ]
 }
